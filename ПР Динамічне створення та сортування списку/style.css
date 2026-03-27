@@ -1,0 +1,31 @@
+body { 
+    font-family: sans-serif; 
+    padding: 20px; 
+}
+
+.error-border { 
+    border: 2px solid red; 
+}
+
+#errorMsg { 
+    color: red; 
+    display: block; 
+    margin-bottom: 10px; 
+    height: 20px; 
+}
+
+li { 
+    cursor: pointer; 
+    padding: 8px; 
+    border-bottom: 1px solid #ddd; 
+}
+
+li:hover { 
+    background: #f0f0f0; 
+    color: #aaa; 
+}
+
+button { 
+    cursor: pointer; 
+    margin-right: 5px; 
+}
