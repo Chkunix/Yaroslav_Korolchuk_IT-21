@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лічильник відвідувань</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📊 Статистика відвідувань</h1>
+        
+        <div class="counter-box">
+            <p>Ви відвідали цю сторінку: <strong id="visit-count">0</strong> раз(и)</p>
+            <button id="reset-btn" class="danger-btn">Скинути історію</button>
+        </div>
+
+        <h3>Історія візитів</h3>
+        <div class="table-wrapper">
+            <table id="history-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Дата та час</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="3.js"></script>
+</body>
+</html>
