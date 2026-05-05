@@ -1,0 +1,38 @@
+База даних: university
+1. students (Головна таблиця)
+●	id – INT, PRIMARY KEY, AUTO_INCREMENT
+●	first_name – VARCHAR(50), NOT NULL
+●	last_name – VARCHAR(50), NOT NULL
+●	group_name – VARCHAR(20)
+●	birth_date – DATE
+2. grades (ON DELETE CASCADE)
+●	id – INT, PRIMARY KEY, AUTO_INCREMENT
+●	student_id – INT, FOREIGN KEY → students.id, ON DELETE CASCADE
+●	subject – VARCHAR(50)
+●	grade – INT
+3. scholarships (NO ACTION)
+●	id – INT, PRIMARY KEY, AUTO_INCREMENT
+●	student_id – INT, FOREIGN KEY → students.id, ON DELETE SET NULL
+●	amount – DECIMAL(8,2)
+●	type – VARCHAR(30)
+4. attendance (NO ACTION)
+●	id – INT, PRIMARY KEY, AUTO_INCREMENT
+●	student_id – INT, FOREIGN KEY → students.id, ON DELETE SET NULL
+●	date – DATE
+●	status – ENUM('present', 'absent', 'late')
+Завдання:
+1.	Створити 5 записів у таблиці students, мінімум з двох різних груп.
+2.	Додати по 2 оцінки кожному студенту в таблицю grades.
+3.	Додати стипендії для 3 студентів у таблицю scholarships.
+4.	Додати 2 записи відвідування для кожного студента у таблицю attendance.
+5.	Оновити прізвище одного з студентів.
+6.	Оновити оцінку в одному з предметів.
+7.	Видалити одного студента:
+○	перевірте, що пов’язані оцінки з таблиці grades також зникли;
+○	перевірте, що записи в scholarships та attendance залишились.
+
+8.	Створити запити:
+○	на виведення всіх студентів;
+○	на виведення студентів, у яких група = 'A1';
+○	на виведення студентів у порядку спадання по даті народження;
+○	на виведення студентів з групи 'A1' у порядку зростання імені.
